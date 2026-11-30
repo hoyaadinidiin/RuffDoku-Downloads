@@ -2,7 +2,7 @@
 
 [**Download Ruff Doku for Android**](https://github.com/hoyaadinidiin/RuffDoku-Downloads/releases/latest/download/RuffDoku-Android.apk)
 
-Current test version: **0.7.8** · Download size: **196.7 MB**.
+Current test version: **0.7.9** · Download size: **196.7 MB**.
 
 Free to download and test. No GitHub account or computer is needed. The download link above stays the same when a new version is published.
 
@@ -18,8 +18,8 @@ For 64-bit ARM Android phones running Android 7.0 or later. An APK is the Androi
 
 Ruff Doku includes 1,160 logic puzzles, 20 dog breeds with 160 individual portraits, a daily 90-second challenge, and bundled 2Ginns music and sound effects for offline play.
 
-[Version 0.7.8 release notes](https://github.com/hoyaadinidiin/RuffDoku-Downloads/releases/tag/v0.7.8). This update removes embedded image metadata without changing the visible artwork, gameplay or audio.
+[Version 0.7.9 release notes](https://github.com/hoyaadinidiin/RuffDoku-Downloads/releases/tag/v0.7.9). This update adds optional review reminders with **Later** and a saved **Already reviewed** choice. Reminders appear in this test build; the Google Play review button stays disabled until the store listing is published.
 
-Previously shared v0.7.1 and v0.7.7 download addresses also supply version 0.7.8. Use the permanent download link above for new invitations.
+Previously shared v0.7.1, v0.7.7 and v0.7.8 download addresses also supply version 0.7.9. Use the permanent download link above for new invitations.
 
 This repository contains the Android installer and instructions. Development source and private testing records are maintained separately.
